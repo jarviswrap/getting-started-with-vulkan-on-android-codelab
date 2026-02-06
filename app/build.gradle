@@ -18,8 +18,8 @@ apply plugin: 'com.android.application'
 apply plugin: 'kotlin-android'
 
 android {
-    compileSdk 33
-    ndkVersion '25.2.9519653'
+    compileSdk 35
+    ndkVersion '25.1.8937393'
     
     defaultConfig {
         shaders {
@@ -27,7 +27,7 @@ android {
         }
         applicationId 'com.android.hellovk'
         minSdk 30
-        targetSdk 33
+        targetSdk 35
         externalNativeBuild {
             cmake {
                 // Available arguments are inside ${SDK}/cmake/.../android.toolchain.cmake file
